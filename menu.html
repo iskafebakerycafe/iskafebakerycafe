@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Menu · Iskafe</title>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid&family=Pacifico&family=Chewy&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/exp.css">
+<link rel="prefetch" href="order.html?embed=1" as="document"><link rel="prefetch" href="css/build.css"><link rel="prefetch" href="js/data.js"><link rel="prefetch" href="js/vessels.js"><link rel="prefetch" href="js/build.js"><link rel="prefetch" href="js/order.js"><link rel="preload" as="image" href="img/jeanelle/sleep1.webp"><link rel="preload" as="image" href="img/jeanelle/rub.webp"><link rel="preload" as="image" href="img/jeanelle/full.webp"><link rel="preload" as="image" href="img/jeanelle/full-surprised.webp"><link rel="preload" as="image" href="img/jeanelle/full-annoyed.webp"><link rel="preload" as="image" href="img/jeanelle/stretch.webp"><link rel="preload" as="image" href="img/jeanelle/library/05-stand-counter-lean.webp"><link rel="preload" as="image" href="img/cafe/surroundings.jpg"><link rel="preload" as="image" href="img/cafe/surroundings-ext.webp"><link rel="preload" as="image" href="img/cafe/menu-table.webp"></head>
+<body data-page="menu" class="exp" data-phase="book">
+
+<!-- ================= THE CAFÉ (first-person illustrated room) ================= -->
+<div class="room" id="room" aria-hidden="true">
+ <div class="pan" id="pan">
+  <div class="stage" id="stage">
+   <div class="ly" data-f=".98" data-d=".55"><img class="bgext" src="img/cafe/surroundings-ext.webp" alt="" aria-hidden="true"><img class="bgimg" src="img/cafe/surroundings.jpg" alt="Inside Iskafe: wooden tables, bakery display, cashier counter and warm hanging lights"></div>
+   <div class="ly" data-f=".98" data-d=".55" id="jlayer">
+    <div class="jn" id="jn"></div>
+    <div class="zz" id="zz"><b>z</b><b>z</b><b>Z</b></div>
+   </div>
+   <!-- Exact-pixel foreground from the café photo. It stays in front of Jeanelle
+        for every pose, so her upper body appears behind the real service counter. -->
+   <div class="ly cashier-front-layer" data-f=".98" data-d=".55" aria-hidden="true">
+    <img class="cashier-front-img" src="img/cafe/cashier-front.webp" alt="">
+   </div>
+  </div>
+ </div>
+ <div class="vig"></div>
+ <div class="dlg" id="dlg" hidden><span class="nameplate">Jeanelle <small>Kahera</small></span><p id="dtxt" aria-live="polite"></p><i class="caret" aria-hidden="true">▾</i></div>
+ <aside class="choice-rail" id="choiceRail" hidden aria-label="Dialogue choices">
+  <div class="choice-head"><span>may tanong kapo?</span><small>Choose a question</small></div>
+  <div class="choice-list" id="choiceList" role="group" aria-label="Choose what to say"></div>
+ </aside>
+ <div class="roombar" id="roombar"><button type="button" id="toBook">← Menu book</button><span id="chip">Order at the cashier</span></div>
+ <aside class="slip" id="slip" hidden aria-label="Order slip"><div class="slip-grip" id="slipGrip" role="slider" tabindex="0" aria-orientation="horizontal" aria-label="Move the order slip left or right" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i aria-hidden="true"></i><span>Drag to move</span><i aria-hidden="true"></i></div><button class="slipx" id="slipx" type="button" aria-label="Close order slip">×</button><iframe id="slipf" title="Iskafe order slip"></iframe></aside>
+</div>
+
+<!-- ================= THE TABLE + MENU BOOK ================= -->
+<section class="table" id="table" aria-label="Iskafe menu book">
+ <div class="bookwrap" id="bookwrap">
+  <div class="book" id="book">
+   <div class="cover"></div><div class="block"></div>
+   <div class="pgs" id="pgs">
+    <div class="pg L" id="pgL"></div><div class="pg R" id="pgR"></div>
+    <div class="cast" id="cast"></div>
+    <div class="leaf" id="leaf" hidden><div class="face f" id="lf"></div><div class="face b" id="lb"></div></div>
+    <div class="spine"></div>
+   </div>
+   <i class="ribbon" aria-hidden="true"></i>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Menu sections">
+   <button type="button" data-cat="0">Pastries</button><button type="button" data-cat="1">Drinks</button><button type="button" data-cat="2">Iscombo Sets</button>
+  </div>
+  <button class="turn prev" id="prev" type="button" aria-label="Previous page">‹</button>
+  <button class="turn next" id="next" type="button" aria-label="Next page">›</button>
+ </div>
+ <div class="tbar">
+  <p class="tinfo" id="tinfo" aria-live="polite">Browse the menu, then place your order at the cashier.</p>
+  <button class="order" id="order" type="button">Ilagay ang menu</button>
+ </div>
+</section>
+<div class="product-modal" id="productModal" hidden aria-hidden="true">
+ <section class="pm-shell" role="dialog" aria-modal="true" aria-label="Menu item details">
+  <button class="pm-close" id="pmClose" type="button" aria-label="Close product details" data-product-close>×</button>
+  <div id="pmBody"></div>
+ </section>
+</div>
+<noscript><p style="position:relative;z-index:99;background:#fff;padding:1rem">This menu needs JavaScript. <a href="menu-classic.html">Open the classic menu</a>.</p></noscript>
+
+<script src="js/data.js"></script><script src="js/main.js"></script>
+<script src="js/book.js"></script><script src="js/cafe.js"></script>
+<script src="js/presenters.js" defer></script><script src="js/sfx.js" defer></script></body></html>

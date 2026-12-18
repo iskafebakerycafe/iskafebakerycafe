@@ -1,0 +1,4 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Paint the Iskafe town</title>
+<style>@font-face{font-family:'Londrina Solid';src:url(../fonts/londrina-solid-latin-400-normal.woff2)}@font-face{font-family:Chewy;src:url(../fonts/chewy-latin-400-normal.woff2)}body{font:16px sans-serif;background:#eec3a0}img{display:block;max-width:100%;margin:.3rem 0 1.5rem}</style>
+<p>Click each link to download, then replace the files in img/town/.</p><div id="out">Painting…</div>
+<script src="paint.js"></script><script>paintAll().then(all=>{out.innerHTML=Object.entries(all).map(([n,u])=>`<a download="${n}.webp" href="${u}">${n}.webp</a><img src="${u}" alt="">`).join('')})</script>
